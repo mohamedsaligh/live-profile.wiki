@@ -1,13 +1,26 @@
 # Welcome to the live-profile wiki!
 
-## Login Mechanism:
+## Signup:
 Users are allowed to signup with application using Google+ and Facebook accounts. System should be able to authenticate with respective open system and pull the basic user profile information as available. Following are the basic profile information required to store in the system.
-1. Fullname
-2. Email
-3. Contact number (should be mobile number)
-4. Gender
-5. Date of Birth
-6. City
-7. State/Country
-8. User's profile picture
+* Fullname
+* Email
+* Contact number (should be mobile number)
+* Gender
+* Date of Birth
+* City
+* State/Country
+* User's profile picture
+
 After successful information retrieval, system has to persist the details in the SmartBill database. 
+Email Id/Contact number will be treated as unique identifier per user profile. After successful singup, user will be redirected to SmartBill signup page with pre-filled information which are retrieved from Google+ or Facebook signups.
+
+User will verify the data pulled, and second page will be allowed to choose user desired password along with confirmation.
+
+Note:
+* With existing function system will not send any confirmation email.
+* There will not be any OTP sent to user for account verification.
+
+Above 2 items will be required for later enhancement. The system would require minimum change during enhancement phase without affecting the existing functionalities.
+
+
+## Login:
